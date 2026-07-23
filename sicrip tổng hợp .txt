@@ -1,0 +1,208 @@
+local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/vinh12eqweaws/zingmods/refs/heads/main/zingpro')))()
+
+local Window = OrionLib:MakeWindow({Name = "ZingMod", HidePremium = false, SaveConfig = true, ConfigFolder = "dxl_bf"})
+
+local Tab = Window:MakeTab({
+	Name = "Sicrip no key",
+	Icon = "rbxassetid://123672136257849",
+	PremiumOnly = false
+})
+
+local Tab2 = Window:MakeTab({
+	Name = " hop sever cần get key",
+	Icon = "rbxassetid://123672136257849",
+	PremiumOnly = false
+})
+
+local Tab3 = Window:MakeTab({
+	Name = "sicrip cần key",
+	Icon = "rbxassetid://123672136257849",
+	PremiumOnly = false
+})
+local Tab4 = Window:MakeTab({
+	Name = "Script kaitun cảm từ a-z",
+	Icon = "rbxassetid://123672136257849",
+	PremiumOnly = false
+})
+Tab3:AddButton({
+	Name = "sicrip trẩu hunb",
+	Callback = function()
+    repeat wait(5) until game:IsLoaded()
+ loadstring(game:HttpGet("https://raw.githubusercontent.com/realkidhub/realkid/refs/heads/main/main.lua"))()
+end
+})
+
+Tab3:AddButton({
+	Name = "sicrip OMG",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Omgshit/Scripts/main/MainLoader.lua"))()
+end
+})
+
+Tab3:AddButton({
+	Name = "Quan tum",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+end
+})
+Tab3:AddButton({
+	Name = "Bnana hunt",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/napun87/script/refs/heads/main/bananacrank.lua"))()
+end
+})
+
+Tab3:AddButton({
+    Name = "redz bnana cần get key 
+    Callback = function()
+         repeat wait(5) until game:IsLoaded()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/realredz-source/BloxFruits/refs/heads/main/main.lua"))()
+end
+})
+
+Tab2:AddButton({
+	Name = "sicrip night hunt",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+        getgenv().Team = "Pirates" -- Marnies
+loadstring(game:HttpGet("https://raw.githubusercontent.com/WhiteX1208/Scripts/refs/heads/main/HopScript.luau"))()
+  	end    
+})
+ 
+Tab2:AddButton({
+	Name = "trẩu hunb",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/realkidhub/realkid/refs/heads/main/main.lua"))()
+end
+})
+
+Tab2:AddButton({
+	Name = "Quantum",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+end
+})
+
+Tab2:AddButton({
+	Name = "sicrip tetdy hunb",
+	Callback = function()
+        repeat wait(5) until game:IsLoaded()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Teddyseetink/Haidepzai/refs/heads/main/TEDDYHUB-FREEMIUM"))()
+end
+})
+
+Tab:AddButton({
+	Name = "NEW: sicrip tay hunb",
+	Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/VTDROBLOX/Animehub/refs/heads/main/Tayhub-PREMIUM.lua"))()
+  	end    
+})
+Tab:AddButton({
+	Name = "NEW: Quantum",
+	Callback = function()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+  	end    
+})
+Tab:AddButton({
+	Name = "anhdepzai",
+	Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/AnDepZaiHub/AnDepZaiHubBeta/refs/heads/main/AnDepZaiHubBeta.lua"))()
+  	end    
+})
+
+Tab:AddButton({
+	Name = "zis 1",
+	Callback = function()
+        loadstring(game:HttpGet("https://github.com/LuaCrack/Zis/raw/refs/heads/main/ZisNjiFullLanguage"))()
+end    
+})
+
+Tab:AddButton({
+    Name = "zis 2",
+    Callback = function()
+        loadstring(game:HttpGet("https://github.com/LuaCrack/Zis/raw/refs/heads/main/ZisGreenVn"))()
+end
+})
+
+ Tab:AddButton({
+     Name = "bnana blox fruts",
+     Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/aloaloalo322/sssdas/refs/heads/main/cc"))()
+end
+})
+
+ Tab:AddButton({
+      Name = "Dragon",
+      Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/dragonhubdev/dragonwitheveryone/refs/heads/main/Main-BF.lua"))()
+end
+})
+
+   Tab:AddButton({
+   Name = "longhihi bnana",
+   Callback = function()
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/longhihilonghihi-hub/BananaHub/refs/heads/main/CombackVersion"))()
+end
+})
+
+    Tab:AddButton({
+    Name = "Vua Hub",
+    Callback = function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/hihiUGI/ubiquitous-octo-fortnight/refs/heads/main/vudatdz.txt"))()
+  end
+})
+
+      Tab:AddButton({
+      Name = "Anime Hub",
+      Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/gatinho1dev/Animemodhub/main/Animemodhub"))()
+    end
+})
+
+      Tab:AddButton({
+       Name = "Longhihi",
+       Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/longhihilonghihi-hub/Devs-LongHiHiV4.5.1/refs/heads/main/Main.TxT.Luau"))()
+      end
+})
+
+        Tab:AddButton({
+        Name = "redz chính thức",
+        Callback = function()
+        loadstring(game:HttpGet("https://relzhub.com/loader"))()
+       end
+})
+
+        Tab:AddButton({
+        Name = "redz fake",
+        Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/UCT-hub/main/refs/heads/main/redz-v2"))()
+        end
+})
+
+       Tab:AddButton({
+       Name = "sicrip Duck tiếng Việt 
+       Callback = function()
+       loadstring(game:HttpGet("https://pastefy.app/0Naj0z7L/raw"))()
+       end
+})
+
+
+Tab4:AddButton({
+	Name = "kaitun gravity",
+	Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Kaitun.lua"))()
+  	end    
+})
+
+Tab4:AddButton({
+	Name = "kaitun bnana",
+	Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/x2RunE/paid_script_cracked/refs/heads/main/banana-cat/loader.lua"))()
+  	end    
+})
